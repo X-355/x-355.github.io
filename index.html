@@ -54,13 +54,12 @@ li div{display:grid;gap:48px 40px}
 li a{display:grid;gap:4px;align-content:start}
 li h3{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;gap:6px 14px;font-size:30px;font-weight:600}
 li p{color:var(--soft);max-width:44em}
-li .note{margin-top:18px;font-size:15px}
 li span{font-weight:600;overflow-wrap:anywhere}
 li em{font:600 14px/1 "Hanken Grotesk",system-ui,sans-serif;color:#111;background:#ebebeb;padding:6px 9px;border-radius:5px}
 li h3 b{font-weight:inherit}
 li a:hover h3 b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 @media(min-width:740px){li div{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;row-gap:4px}.two div{grid-template-columns:repeat(2,minmax(0,1fr))}li a{grid-row:span 3;grid-template-rows:subgrid}}
-@media(min-width:740px){.ph{display:none}}@media(max-width:739px){.note{display:none}}
+@media(min-width:740px) and (max-width:1089px){h3:has(.ph){flex-direction:column;align-items:flex-start;flex-wrap:nowrap}}
 footer{background:var(--deep);color:#fff;font-size:17px;font-weight:600}footer .in{padding-block:24px}
 </style>
 <ul class="in">
@@ -70,8 +69,7 @@ footer{background:var(--deep);color:#fff;font-size:17px;font-weight:600}footer .
 <a href="https://lecrossing.com"><h3><b>Le Crossing</b></h3><p>A scorpion asks a frog for a ride across the river and swears it won’t sting. Do you trust it? A new river every day, play money only.</p><span>lecrossing.com</span></a></div></li>
 <li><div><a href="https://cointelescope.org"><h3><b>CoinTelescope</b> <em class="ph">Not financial advice</em></h3><p>Crypto markets at a glance: prices, season index, movers and red flags.</p><span>cointelescope.org</span></a>
 <a href="https://radar.cointelescope.org"><h3><b>ATL Radar</b> <em class="ph">Not financial advice</em></h3><p>How far each top coin sits above its lowest price, and how past retests went.</p><span>radar.cointelescope.org</span></a>
-<a href="https://radar.cointelescope.org/lab/"><h3><b>Research Lab</b> <em class="ph">Not financial advice</em></h3><p>Trading ideas tested on real data: futures, price lows, funding, Polymarket and paper bots. Failures published too.</p><span>radar.cointelescope.org/lab</span></a></div>
-<p class="note">Crypto pages are research, not financial advice.</p></li>
+<a href="https://radar.cointelescope.org/lab/"><h3><b>Research Lab</b> <em class="ph">Not financial advice</em></h3><p>Trading ideas tested on real data: futures, price lows, funding, Polymarket and paper bots. Failures published too.</p><span>radar.cointelescope.org/lab</span></a></div></li>
 <li class="two"><div><a href="https://huggingface.co/xi1514r/lanka-weather"><h3><b>Hugging Face</b></h3><p>The Weather Lab’s rain model, free to download, with its test scores.</p><span>huggingface.co/xi1514r</span></a>
 <a href="https://github.com/X-355"><h3><b>GitHub</b></h3><p>The code and test results behind the public projects, open to all.</p><span>github.com/X-355</span></a></div></li>
 </ul>
