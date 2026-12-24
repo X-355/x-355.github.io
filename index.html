@@ -33,7 +33,8 @@ a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 </head>
 <body>
 <style>
-body{position:relative;--fade:.1}
+body{position:relative;--fade:.1;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
 @media(max-width:739px){body{--fade:.045}}
 li p,li span,li b{text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff,0 0 5px #fff}
 body::before{content:"";position:absolute;inset:0;z-index:-1;background:url(bg.svg) top center/cover;-webkit-mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,var(--fade)) clamp(150px,27vw,330px));mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,var(--fade)) clamp(150px,27vw,330px))}
