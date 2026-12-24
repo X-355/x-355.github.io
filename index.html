@@ -27,17 +27,15 @@ a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 </head>
 <body>
 <style>
-.cover{display:block;width:100%;height:clamp(190px,34vw,400px);object-fit:cover}
+body{position:relative}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:url(bg.svg) top center/cover;-webkit-mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,.1) clamp(150px,27vw,330px));mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,.1) clamp(150px,27vw,330px))}
+header{padding-top:clamp(145px,19vw,230px)}
 header{padding-bottom:28px}
-.me{display:flex;align-items:flex-start;gap:clamp(16px,3vw,28px);margin-top:calc(clamp(112px,17vw,168px)/-2)}
-.me img{width:clamp(112px,17vw,168px);height:auto;aspect-ratio:1;position:relative;border-radius:50%;background:#fff;border:4px solid #fff;box-shadow:0 0 0 1px var(--ink);flex:none}
-h1{font-size:clamp(46px,8vw,76px);font-weight:800}
-.me>div{padding-top:calc(clamp(112px,17vw,168px)/2 + 12px)}
-.me small{display:block;font-weight:700;margin-top:2px;font-size:clamp(17px,2.4vw,21px);line-height:1.3;color:var(--soft)}
+h1{font-size:clamp(60px,10vw,104px);font-weight:800}
+header small{display:block;font-weight:700;margin-top:2px;font-size:clamp(26px,4.2vw,42px);line-height:1.15;color:var(--soft)}
 </style>
 <header>
-<img class="cover" src="cover.svg" alt="Network of connected points" width="1800" height="640">
-<div class="in"><div class="me"><img src="profile.svg" alt="" width="480" height="480"><div><h1>X-355</h1><small>xi1514r</small></div></div></div>
+<div class="in"><h1>X-355</h1><small>xi1514r</small></div>
 </header>
 
 <main>
