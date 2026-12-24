@@ -33,8 +33,10 @@ a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 </head>
 <body>
 <style>
-body{position:relative}
-body::before{content:"";position:absolute;inset:0;z-index:-1;background:url(bg.svg) top center/cover;-webkit-mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,.1) clamp(150px,27vw,330px));mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,.1) clamp(150px,27vw,330px))}
+body{position:relative;--fade:.1}
+@media(max-width:739px){body{--fade:.045}}
+li p,li span,li b{text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 5px #fff,0 0 5px #fff}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:url(bg.svg) top center/cover;-webkit-mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,var(--fade)) clamp(150px,27vw,330px));mask:linear-gradient(#000 0,#000 clamp(50px,7vw,90px),rgba(0,0,0,var(--fade)) clamp(150px,27vw,330px))}
 header{padding-top:clamp(145px,19vw,230px)}
 header{padding-bottom:28px}
 h1{font-size:clamp(60px,10vw,104px);font-weight:800}
@@ -68,7 +70,7 @@ footer{background:var(--deep);color:#fff;font-size:17px;font-weight:600}footer .
 <li><div><a href="https://cointelescope.org"><h3><b>CoinTelescope</b></h3><p>Crypto markets at a glance: prices, season index, movers and red flags.</p><span>cointelescope.org</span></a>
 <a href="https://radar.cointelescope.org"><h3><b>ATL Radar</b></h3><p>How far each top coin sits above its lowest price, and how past retests went.</p><span>radar.cointelescope.org</span></a>
 <a href="https://radar.cointelescope.org/lab/"><h3><b>Research Lab</b></h3><p>Trading ideas tested on real data: futures, price lows, funding, Polymarket and paper bots. Failures published too.</p><span>radar.cointelescope.org/lab</span></a></div>
-<p class="note">The crypto pages are research tools, not financial advice.</p></li>
+<p class="note">Crypto pages are research, not financial advice.</p></li>
 <li class="two"><div><a href="https://huggingface.co/xi1514r/lanka-weather"><h3><b>Hugging Face</b></h3><p>The Weather Lab’s rain model, free to download, with its test scores.</p><span>huggingface.co/xi1514r</span></a>
 <a href="https://github.com/X-355"><h3><b>GitHub</b></h3><p>The code and test results behind the public projects, open to all.</p><span>github.com/X-355</span></a></div></li>
 </ul>
